@@ -1,4 +1,4 @@
-# Voice-Based Cursor 🎤🤖
+# Voice-Based Cursor
 
 An AI-powered voice assistant that can execute shell commands and help with file operations using natural language.
 
@@ -168,10 +168,6 @@ sudo systemctl status mongod
 docker ps | grep mongodb
 ```
 
-## License
-
-MIT License - see LICENSE file for details
-
 ## Acknowledgments
 
 - OpenAI for GPT-4 API
@@ -180,6 +176,6 @@ MIT License - see LICENSE file for details
 
 ## Contact
 
-Your Name - [Arpit Kumar Singh](www.linkedin.com/in/arpit-kumar-singh-aks100606)
+[Arpit Kumar Singh](www.linkedin.com/in/arpit-kumar-singh-aks100606)
 
 Project Link: [https://github.com/ArpitKrSingh7/VoiceBasedCursor.git](https://github.com/ArpitKrSingh7/VoiceBasedCursor.git)
